@@ -1,0 +1,60 @@
+.containerDelete{
+    background-color: white;
+    color: black;
+    width: 600px;
+    height: 150px;
+    position: absolute;
+    top:40%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.containerDelete h1{
+    font-size: 35px;
+    margin-top: 10px;
+}
+.containerDelete p{
+    color: #5a5858;
+    margin: 10px 0;
+}
+.containerDelete .buttonsDelete{
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    display: flex;
+    gap: 18px;
+}
+.containerDelete .buttonsDelete button{
+    border: none;
+    background-color: transparent;
+    color: brown;
+    font-size: 20px;
+    cursor: pointer;
+    transition: .4s;
+}
+.containerDelete .buttonsDelete button:hover{
+    color: rgb(83, 8, 8);
+}
+@media(max-width:830px){
+    .containerDelete{
+        width: 500px;
+        height: 150px;
+    }
+    .containerDelete h1{
+        font-size: 25px;
+    }
+}
+@media(max-width:530px){
+    .containerDelete{
+        width: 300px;
+        height: 150px;
+    }
+    .containerDelete h1{
+        font-size: 18px;
+    }
+    .containerDelete p{
+        font-size: 15px;
+    }
+    .containerDelete .buttonsDelete button{
+        font-size: 15px;
+    }
+}

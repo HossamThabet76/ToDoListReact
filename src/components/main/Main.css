@@ -1,0 +1,69 @@
+.project{
+    background-color: white;
+    width: 800px;
+    margin: 30px auto;
+    text-align: center;
+    padding: 20px;
+}
+.title{
+    font-size: 25px;
+    margin-bottom: 30px;
+}
+.boxs{
+    margin-top: -10px;
+    margin-bottom: 30px;
+}
+.boxs button{
+    border: none;
+    background-color: white;
+    font-size: 15px;
+    border: 1px solid #bbb;
+    padding: 3px 5px;
+    cursor: pointer;
+    transition: .4s;
+}
+.boxs button.active,.boxs button:hover{
+    color:brown;
+    background-color: rgba(255, 0, 0, 0.111);
+}
+.buttonsAdd{
+    display: flex;
+    justify-content: space-between;
+}
+.buttonsAdd button,.buttonsAdd input{
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    border: 1px solid #ccc;
+    padding: 5px;
+}
+.buttonsAdd button:first-child{
+    width: 29.5%;
+    cursor: pointer;
+    background-color: rgb(0, 140, 255);
+    color: white;
+    transition: .5s;
+}
+.buttonsAdd button:first-child:hover{
+    background-color: rgb(4, 112, 200);
+}
+.buttonsAdd input{
+    width: 69.5%;
+}
+@media(max-width:825px){
+    .project{
+        width: 600px;
+    }
+}
+@media(max-width:620px){
+    .project{
+        width: 400px;
+        padding: 10px;
+    }
+}
+@media(max-width:420px){
+    .project{
+        width: 100%;
+    }
+}

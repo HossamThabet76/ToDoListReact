@@ -1,0 +1,55 @@
+.task{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(0, 140, 255);
+    margin: 20px;
+    padding: 15px;
+    color: white;
+    font-size: 20px;
+    height: 80px;
+    transition: .4s;
+}
+.task:hover{
+    height: 100px;
+}
+p{
+    order: 2;
+}
+.taskButtons{
+    display: flex;
+    gap: 5px;
+}
+.taskButtons button{
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    border: none;
+    cursor: pointer;
+}
+.taskButtons button:first-child{
+    border: 2px solid red;
+    color: red;
+    transition: .4s;
+}
+.taskButtons button:first-child:hover{
+    background-color: red;
+    color: white;
+}
+.taskButtons button:nth-child(2){
+    border: 2px solid blue;
+    color: blue;
+    transition: .4s;
+}
+.taskButtons button:nth-child(2):hover{
+    background-color: blue;
+    color: white;
+}
+.taskButtons button:nth-child(3){
+    border: 2px solid green;
+}
+@media(max-width:420px){
+    .task{
+        margin: 10px 5px;
+    }
+}
